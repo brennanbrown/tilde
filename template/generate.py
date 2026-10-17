@@ -30,6 +30,7 @@ HOSTS = [
     dict(key="cosmic", name="cosmic.voyage", url="https://cosmic.voyage/Genawaaboonagak", login="brennan", email="brennan@cosmic.voyage", note="pubnix built around a shared science-fiction story", gen=True, host_url="https://cosmic.voyage"),
     dict(key="envs",   name="envs.net",      url="https://envs.net/~brennan",    login="brennan", email="brennan@envs.net",      note="minimalist tilde with a long service list", gen=True, host_url="https://envs.net"),
     dict(key="green",  name="tilde.green",   url="https://tilde.green/~brennan", login="brennan", email="brennan@tilde.green",   note="2022 tilde focused on creativity and wildness", gen=True, host_url="https://tilde.green"),
+    dict(key="rwrs",   name="rw.rs",         url="https://rw.rs/~brennan",     login="brennan", email="brennan@rw.rs",          note="experimental pubnix with a 199X aesthetic", gen=True, host_url="https://rw.rs"),
 ]
 
 # Per-host paragraph inserted at {{FLAVOR}} in pages/index.html.
@@ -43,6 +44,9 @@ service list and little fuss. My account is configured mostly for mail
 (mutt) and chat (weechat), so consider this page a signpost more than a home.</p>""",
     "green": """<p>This is my fresh page on <a href="https://tilde.green">tilde.green</a>, a
 2022 tilde focused on creativity and wildness.</p>""",
+    "rwrs": """<p><a href="https://rw.rs">rw.rs</a> is the "random web server": an
+open-source, free-to-join tildeverse pubnix with a 199X aesthetic. Newest
+account on the roster, so this page is the standard signpost for now.</p>""",
 }
 
 # Per (host, page) fragment inserted at {{EXTRA}}.
