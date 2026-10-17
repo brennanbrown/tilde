@@ -1,5 +1,5 @@
 /* tilde.css: shared stylesheet for ~brennan's pubnix pages (moonflower).
-   Per-host flavour: <body class="envs|green|cosmic">
+   Per-host flavour: <body class="envs|green|cosmic|rwrs">
    Key + wallet blocks: <div class="key"><p>label</p><pre>data</pre></div>
    ASCII banners: <pre class="ascii">
    No CSS variables. Light scheme is the default (old browsers get that),
@@ -36,6 +36,7 @@ tbody tr:nth-child(even){background:#f4efe6}
 .cosmic{background:#f1eef9}
 .envs{background:#f4f4ef}
 .green{background:#eaf3e4}
+.rwrs{background:#f6eeda}
 
 @media(prefers-color-scheme:dark){
 body{background:#262624;color:#eae5da}
@@ -50,4 +51,5 @@ tbody tr:nth-child(even){background:#1c1c1c}
 .cosmic{background:#201e2e}
 .envs{background:#22221e}
 .green{background:#1a2718}
+.rwrs{background:#241f15}
 }
