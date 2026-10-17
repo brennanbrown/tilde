@@ -38,3 +38,16 @@
 **/.cache/
 **/eln-cache/
 
+# Private notes & generated site (kept local only)
+/wiki/
+/docs/
+
+# OS & tool clutter
+.DS_Store
+**/.config/go/telemetry/
+**/.backup.tar.gz
+**/.yesterday.tar.gz
+
+# Local-only archives (mirrors sync.excludes)
+*.old
+
