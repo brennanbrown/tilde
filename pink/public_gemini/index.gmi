@@ -114,6 +114,32 @@ NjnqTTU=
 -----END CERTIFICATE-----
 ```
 
+I also keep a second certificate as a recovery identity for Astrobotany
+(since 2026-10-10):
+
+SHA-256 fingerprint:
+F6:19:CD:3A:F1:6F:66:C2:4C:F0:E9:F6:30:E5:F2:CE:C7:45:31:56:77:DD:5B:12:47:9C:B4:07:DD:91:B3:BA
+
+```Astrobotany recovery certificate (2026-10-10)
+-----BEGIN CERTIFICATE-----
+MIICqjCCAZICCQCr/odrnn2pvDANBgkqhkiG9w0BAQsFADAWMRQwEgYDVQQDDAtB
+c3Ryb2JvdGFueTAgFw0yNjEwMTAwODMzNTlaGA85OTk5MTIzMTIzNTk1OVowFjEU
+MBIGA1UEAwwLQXN0cm9ib3RhbnkwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK
+AoIBAQC+GZHQEmZTv2mKVnFazf+vHnrxhPcx+YYaqUbJaK1tCxbd07PN9kEbcbV0
+a+HxWbORrN8y4xTLCRRXk0/Heslxu5jgznbl+ivWSjqTG7c7aiFbNSSUYFyXIMwj
+0WYJv6AWlt9klq9ObGiKFrdKwiYtj2Hm+Ik2K2HknM73CZzeY+jXZC2pCVg3ORu4
+g2FK5ElQrEcv4WhOmSaJAfYYEd4TwyrK9RhA9MY8Z89128l58ebOxgl3mACIq8+j
+GPsPKkdq/hn55RFUi1sEleOAqb2A3EmYhPu6AZWnp7lWeK2VnpZXwDrOnd2ho4bt
+eUjuPLnCkV7Xy4SyhV57g/2aDM8FAgMBAAEwDQYJKoZIhvcNAQELBQADggEBAE3/
+y9V7uAEmfy1dT50KFSEvhi4FeiCZ6/0Hbc9QXcX8+e3hhPmAFKMKdV4Rz6OZ3LtO
+GJb1qg2YG4Mpk9PK+Dg3L+bjLRT8eL+94vRAXH3yzvqEmBPEN+VQs/s8C0BkDCOG
+YtMmjpB+9urbkgb1rWh9qxCuqIPLb5FSJS/6fvygTTJzNxWrsmrDgAoR6fodRpXQ
+qODdUZJi0UzW6jsVnM/eruJr/aOsBZ6uEKfn63/dCpR+d7Rm2SKoKXuAsjZ1BVha
+TLVMn2LUU2bRYB0W4oXpvGt+5wg/gH6sNW2M0V5fZdpfyTRMjK7jph9qtlvZAicd
+PulUbHjskK6if+MDv1M=
+-----END CERTIFICATE-----
+```
+
 The certificate below is retired. Its private key was destroyed in a device
 crypto-erase on 2026-09-23. It's kept here for verification and history only.
 
