@@ -1,0 +1,70 @@
+# Wednesday, November 3rd, 2026
+
+Hello, journal! I hope you've been doing well.
+
+As always, it's been awhile since my last entry. I'm happy to say I've been busy
+with site maintenance and Ruby code and Docker. https://fanfiction.lol has
+reached 1,000 members, tripling in size in less than a week!
+
+If you haven't heard, the largest fanfiction site in the world, Archive of Our
+Own, is shut down for 2-4 weeks due to a security breach. And I've been running
+fanfiction.lol since May, and was by chance well-prepared for the migration of
+users.
+
+I've taken the time to improve performance as well as UI/UX for the site. I
+think the stylings look a lot nicer now, and the dark theme is finally finished
+too. The response has been really nice and kind, and I'm really happy I can use
+my skillset to do a little good in the world. I hope that I can demonstrate that
+operating in good faith and assuming the best in people can actually be
+beneficial rather than ruinous, at least sometimes.
+
+But I would say I've been doing only half the work—despite hundreds of fics
+being uploaded in the past few days, Jar has wrangled nearly all the tags! I'm
+really blown away and thankful for her dedicate and recruiting other wranglers.
+I know I wouldn't have been able to handle the site's influx if I was the one
+who had to organize everything. I know there are more wranglers on my site but
+I'm really only in communication with Jar since I deleted my corporate social
+media.
+
+Anyway, it's been really encouraging, and makes me want to start a new sysadmin
+project for people. I'm not sure what... (I'm already creating a new forum and
+wiki with a friend actually, but that's a secret for now).
+
+You'd think there would be a bunch of philanthropic coding projects with the
+rise of genAI, right? But it seems like everyone interested in using that seems
+to be making things for completely different reasons. I mean, the controversy
+and justified outrage surrounding ao3.life is a good example. No amount of
+computation tooling can replace values, heart, and human grit. But okay, enough
+of preaching to the choir on my littleee soapbox.
+
+I noticed a few archives have disabled icon uploads, as that's speculated to be
+why AO3 shut down and was breached, but looking at the codebase, the only way I
+see that being possible is with KindaRails2Shell, which should have been patched
+in June-July. I don't see this as a viable threat, so avatars are still enabled
+on fanfiction.lol (even if they make my wax wings much hotter).
+
+Today is also midterm election day for the United States! It's crazy to me how
+many elections and voting there has been in the past month, like everyone is
+getting it all done at once. Alberta just voted to stay in Canada (yay!) and BC
+just voted a conservative gov't for the first time in a century (boo!). My
+brother is coming over later and I'm sure we'll make a drinking game out of
+watching the election results.
+
+I've also decided that I want to independently publish a new book this year,
+which gives me two months. I bought a Microsoft Office 2019 key on g2a.com for
+$30CAD, and to my surprise it actually worked! I had a free copy of Office
+thanks to my university, but lost access to that once I graduated. I looked into
+using another writing platform for writing a book, but I've done the manuscripts
+for all nine of my previous books with MS Word, and it just handles margins and
+complex heading patterns and footnote organization really well. Of course, the
+added benefit of using the 2019 version is there's no copilot bullshit! :D
+
+My biggest difficulty is curation. There's around a 700-page limit and that fits
+like a 3rd of my blog's writing since 2025. I'm thinking of splitting it up into
+multiple volumes, maybe. I get that it's silly to make a paid-book version of
+the blog I have for free (I have no plans of adding book-exclusive writing to
+it) but I am moreso doing this so I have a nice physical archive of my own work.
+
+Anyways, that's about it. Back to another day of trying to improve code and
+ensuring nothing explodes! I've gotten most of what I've wanted done already,
+but there is always more to do. Probably a nap later, too.
