@@ -1,0 +1,84 @@
+# Sunday, November 15th, 2026
+
+Hello! My journal has quite a few new followers, mostly Pillowfort folk
+who've migrated to Dreamwidth. Thanks for reading and being here! It is so
+unreasonably nice and snowless for the middle of November in Canada.
+
+I've been contemplating my future a lot lately. It's been almost exactly a
+year since I started my indieweb blog
+[brennan.day](https://brennan.day), and I had this mysterious compulsion
+that allowed me to write around half a million words in that time. (I was
+cursed by a witch around that time, but that's for another time)
+
+It's been fruitful and productive, but it's time to recalibrate: what do I
+want to be spending my time doing each day? Where do I want to be in ten
+years? Only ever looking five-feet ahead of me has been great to avoid the
+analysis paralysis of planning, but at some point I do need to get my shit
+together and figure out my life.
+
+To start, I've learned that I love being a sysadmin and
+[webmaster](https://brennan.day/webmaster-a-manifesto-for-everyone/). I
+love hosting and maintaining websites for people to freely use for
+themselves.
+
+This, however, is not a job. Since I'm doing it for free. I make sure that
+I have donation/membership pages set up so people *can* support me, but I'd
+never make it pertinent or required. Especially when there are
+[so many much more important causes](https://brennan.day/giving/) for
+people to be giving their money towards. I am incredibly lucky and
+privileged in that way.
+
+So, I need to figure out what I can offer people that would be an ethical,
+fair, sustainable way to make money. As Mary wrote in a previous entry, a
+lot of creators put entries like this behind a paywall and mark it "behind
+the scenes" and that feels silly to me.
+
+I like the idea of giving people the ability to give their input on what
+my next topic of writing should be (and I have a banner at the top of
+brennan.day asking people to send me things to share!), but again I don't
+know if that should be a "paid" feature.
+
+I had plans to start an online writing school, which in theory sounds
+really exciting to me, but I just don't see having the time and energy for
+that kind of thing with how much I'm dedicating to my own writing and
+coding. When I was in university, my entire online presence was
+essentially on hiatus for 4 years because pedagogy and running a writing
+collective took all my time and effort.
+
+Anyways, back to what I *do* enjoy. I spoke to the owner of Pillowfort,
+Julia, the other week and she outlined all the work (and money) it would
+take to run Pillowfort. I admit it was incredibly daunting, but I was up
+to the task simply because I saw how many people deeply appreciated the
+platform and felt it was irreplaceable.
+
+Julia decided to not hand over PF and is closing it down, which I think is
+more than fair and understandable. Even though I think I align well with
+the values of PF, I am still really inexperienced and new to a lot of
+roles required to run such a massive website.
+
+But, good news! The code is becoming open source, so I will be spinning up
+my own instance, starting from 0 instead of, like, 200,000 users. Much
+less daunting! The feedback I've gotten so far has been positive and I'm
+excited for this in the upcoming months to sink my teeth into.
+
+That said, I have to be candid and admit I am a little wary of being
+regarded as "good" enough to run a platform like this. I completely
+understand everyone is exhausted with so much in the tech world being run
+by harmful, [weird little guys](https://drewdevault.com/weird-guys/), and
+I do try my best to be benevolent and graceful and conscientious. But it
+does cause scrupulous obsessive-compulsive thoughts that one day I won't
+be good enough, for whatever reason, and all the consequences that cascade
+from that.
+
+Though all that has much less to do with PF specifically and the Internet
+and culture far more broadly.
+
+I know I have to meet people where they are, and right now, a lot of
+people are weary themselves, exhausted and skeptical. Everyone has earned
+the right to be vigilant about new initiatives online made by new people,
+I know that's why I got so much backlash for fanfiction.lol initially. And
+I hope that my actions are able to speak louder than my neurotic,
+navel-gazing words :P
+
+Hm, I will hammer out more details later. I think getting all this out in
+words is a good start.
