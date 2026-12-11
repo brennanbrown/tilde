@@ -3,3 +3,7 @@
 .emacs.d/eln-cache/
 # local-only archives that must survive --delete (e.g. old botany saves)
 *.old
+# xterm-ghostty terminfo auto-installed by `ghostty +ssh`; runtime
+# artifacts, identical on every host, still present on the remotes
+.terminfo/
+.terminfo.cdb
