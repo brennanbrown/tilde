@@ -44,8 +44,12 @@
         Read it with <code>mutt</code>, <code>alpine</code>, <code>elm</code>,
         or <code>mailx</code></li>
     <li>Webmail: <a href="https://mx.sdf.org">mx.sdf.org</a> (SDF credentials)</li>
-    <li>Mail clients: IMAP <code>mx.sdf.org:993</code>, SMTP
-        <code>mx.sdf.org:465</code> (SSL)</li>
+    <li>Mail clients: IMAP <code>mx.sdf.org:993</code> (SSL/TLS), POP3
+        <code>mx.sdf.org:110</code>. Sending through SMTP AUTH
+        (<code>mx.sdf.org:587</code>, STARTTLS) needs VPM, VHOST, or
+        MetaARPA: username is <code>yourdomain@sdf.org</code>, password
+        is the secret set with <code>mkvpm set</code>, not your shell
+        password</li>
     <li>Forwarding: put a destination in <code>~/.forward</code></li>
   </ul>
 
