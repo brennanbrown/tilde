@@ -36,7 +36,9 @@ mirrors one remote home directory (or its web/gopher space).
 
 ### [`town/`](town/): tilde.town
 
-The account I currently use most.
+A social pubnix started in 2014 by ~vilmibm: an intentional community
+built around shared tools and interaction rather than web hosting. The
+account I currently use most.
 
 - [`public_html/`](town/public_html/): homepage
 - [`.ttbp/`](town/.ttbp/): [ttbp](https://github.com/modgethanc/ttbp)
@@ -53,6 +55,9 @@ The account I currently use most.
 
 ### [`pink/`](pink/): tilde.pink
 
+A Gemini-first tilde: the community centers on capsules and gemlogs
+rather than traditional http web hosting.
+
 - [`public_gemini/`](pink/public_gemini/): canonical source of my main
   Gemini capsule: gemlog, guides (*Beginner's Guide to Gemini*,
   *Blogging on Gemini*, *Publishing Workflow*), poetry, book/film/music
@@ -68,6 +73,9 @@ The account I currently use most.
 
 ### [`club/`](club/): tilde.club
 
+The server that kicked off the 2014 tilde revival; a general-purpose
+community pubnix with web, gopher, and gemini spaces.
+
 - [`public_html/`](club/public_html/): homepage plus a bashblog-style
   blog ([`blog/`](club/public_html/blog/), with
   [`feed.rss`](club/public_html/blog/feed.rss) and
@@ -81,6 +89,8 @@ The account I currently use most.
 
 ### [`sdf/`](sdf/): SDF Public Access UNIX
 
+The oldest and largest pubnix around: a non-profit public-access UNIX
+system running since 1987 (as a BBS, shells since the 90s), on NetBSD.
 Login is `bren`, not `brennan`. SDF keeps nearly nothing in `$HOME`; the
 content sits at paths symlinked from `~`, and those targets are mirrored
 into local directories instead:
@@ -100,11 +110,14 @@ symlinked dirs.
 
 ### [`envs/`](envs/): envs.net
 
-Configured for mail and chat (mutt, weechat, byobu);
+A well-established German pubnix with a large service roster: shell
+accounts, mail, chat, and web/gemini/gopher hosting. Configured for
+mail and chat (mutt, weechat, byobu);
 [`public_html/`](envs/public_html/) pages generated from `template/`.
 
 ### [`green/`](green/): tilde.green
 
+A small general-purpose tilde community pubnix.
 [`public_html/`](green/public_html/) pages generated from `template/`.
 
 ### [`rwrs/`](rwrs/): rw.rs
@@ -116,8 +129,8 @@ running since 2019) with a 199X aesthetic. Minimal box: no `micro`, no
 
 ### [`template/`](template/): shared pubnix pages
 
-Single source of truth for some accounts (**green**, **cosmic**,
-**envs**, **rwrs**; town/club/sdf have their own pages, and pink is
+Source of truth for the accounts **green**, **cosmic**, **envs**, 
+**rwrs**; town/club/sdf have their own pages, and pink is
 gemini-only):
 
 - [`tilde.css`](template/tilde.css): shared stylesheet, copied into each
@@ -140,7 +153,9 @@ and copy `tilde.css`. Edit the template files, re-run, re-upload.
 
 ### [`smolpub/`](smolpub/): smol.pub capsule source
 
-Local source for `gemini://brennan.smol.pub`: capsule pages
+A hosted publishing service for the small web rather than a shell
+pubnix: gemini/gopher/web pages are managed through its web UI. This
+dir is the local source for `gemini://brennan.smol.pub`: capsule pages
 (`home.gmi`, `about.gmi`, `links.gmi`, `gemini-guide.gmi`), gemtext
 versions of site posts in [`posts/`](smolpub/posts/), Smol Pub
 header/footer in [`templates/`](smolpub/templates/), admin/public CSS in
@@ -154,7 +169,9 @@ describing the Smol Pub knobs.
 
 ### [`listings/`](listings/)
 
-Descriptions submitted to web directories and webrings:
+Nightfall City is a fictional-city-themed indie web directory; the
+"shore" lists residents' sites. Descriptions submitted to web
+directories and webrings:
 [`brennan-day.txt`](listings/brennan-day.txt) (Writer's Lane),
 [`nightfall.txt`](listings/nightfall.txt) (Nightfall City).
 
@@ -180,7 +197,7 @@ Descriptions submitted to web directories and webrings:
 
 ## Not tracked
 
-[`.gitignore`](.gitignore) keeps out credentials (`.ssh/`, `.gnupg/`,
+[`.gitignore`](.gitignore) ignores credentials (`.ssh/`, `.gnupg/`,
 `.keychain/`, weechat `sec.conf`/`irc.conf`, `.pinerc`, `.muttrc`, and
 similar), mail, logs and shell histories, caches, OS clutter, and
 private local directories.
