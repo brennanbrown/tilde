@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Brennan Kenneth Brown's room on the MelonLand Everyone Site.">
+<meta name="nav-theme" content="purple">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css2?family=Comic+Neue:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap">
+<title>~brennan @ melonland</title>
+<style type="text/css">
+  :root {
+    color-scheme: dark;
+    --bg: #121212;
+    --bg-soft: #1a1a1a;
+    --bg-softer: #212121;
+    --fg: #f2f2f2;
+    --muted: #b3b3b3;
+    --border: #404040;
+    --red: #de8296;
+    --orange: #e8a468;
+    --yellow: #ffd60a;
+    --green: #39d353;
+    --aqua: #00e5ff;
+    --blue: #86baff;
+    --purple: #cc99ff;
+    --link: var(--blue);
+    --link-hover: var(--aqua);
+    --ascii-ink: #121212;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: "Comic Neue", "Comic Sans MS", cursive;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 20px;
+    max-width: 84ch;
+    margin: 0 auto;
+  }
+
+  a {
+    color: var(--link);
+    text-decoration: wavy underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+  }
+  a:hover {
+    color: var(--link-hover);
+    text-decoration-style: solid;
+  }
+  a:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 3px;
+  }
+
+  h1, h2 {
+    color: var(--fg);
+    font-family: "Comic Neue", "Comic Sans MS", cursive;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-align: center;
+  }
+  h1 { font-size: 1.9rem; margin: 0.35em 0 0.45em; }
+  h2 { font-size: 1.35rem; margin: 0 0 0.55em; }
+  p, ul { margin-top: 0; }
+  ul { padding-left: 1.25em; }
+  li { margin: 0.3em 0; }
+  img { max-width: 100%; height: auto; }
+
+  .ascii-art {
+    background: linear-gradient(90deg, var(--red), var(--orange), var(--yellow), var(--green), var(--aqua), var(--blue), var(--purple));
+    color: var(--ascii-ink);
+    display: block;
+    font-family: ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace;
+    font-size: clamp(8.5px, 2vw, 18px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 auto 20px;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 0.5em 0;
+    white-space: pre;
+    width: max-content;
+  }
+
+  .hero {
+    align-items: center;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 20px 0;
+    padding: 18px;
+    text-align: center;
+  }
+  .portrait {
+    border: 3px solid var(--yellow);
+    flex: none;
+    width: min(220px, 100%);
+  }
+  .melon {
+    color: var(--green);
+    font-size: 1.4em;
+  }
+  .bio { margin: 0; }
+
+  .section {
+    border-top: 2px solid var(--yellow);
+    margin: 26px 0;
+    padding: 18px 0 0;
+  }
+  .section:nth-of-type(2n) { border-top-color: var(--aqua); }
+  .section:nth-of-type(3n) { border-top-color: var(--purple); }
+
+  .box {
+    background: var(--bg-soft);
+    border: 1px solid var(--yellow);
+    margin: 18px 0;
+    padding: 10px 12px;
+    text-align: center;
+  }
+  .box p {
+    color: var(--yellow);
+    margin: 0;
+  }
+
+  .links, .now-list, .everyone-list {
+    margin: 12px 0;
+  }
+  .link-item {
+    margin: 5px 0;
+  }
+  .now-item {
+    color: var(--fg);
+    margin: 8px 0;
+  }
+  .link-item:nth-child(odd) a { color: var(--aqua); }
+  .link-item:nth-child(even) a { color: var(--yellow); }
+  .link-item:nth-child(3n) a { color: var(--orange); }
+  .link-item:nth-child(4n) a { color: var(--purple); }
+  .link-item:nth-child(5n) a { color: var(--blue); }
+  .link-item:nth-child(6n) a { color: var(--red); }
+  .link-item:nth-child(7n) a { color: var(--green); }
+
+  .palette {
+    border: 1px solid var(--border);
+    display: block;
+    margin: 14px auto;
+    width: 100%;
+  }
+
+  .badge-row {
+    align-items: center;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin: 20px 0;
+    padding: 14px;
+  }
+  .badge-row img {
+    display: block;
+    image-rendering: auto;
+  }
+  .web-badge { width: 64px; }
+  .everyone-badge { width: 64px; }
+
+  audio {
+    background: var(--bg-softer);
+    display: block;
+    margin: 10px 0;
+    max-width: 100%;
+    width: 100%;
+  }
+  .fine-print {
+    color: var(--muted);
+    font-size: 0.86em;
+  }
+
+  .footer {
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+  }
+
+  @media (max-width: 640px) {
+    body { padding: 12px; }
+    .hero { padding: 14px 12px; }
+  }
+</style>
+</head>
+<body>
+
+<pre class="ascii-art" aria-hidden="true">
+         ,            __ \/ __
+     /\^/`\          /o \{}/ o\   If I had a flower for each time
+    | \/   |         \   ()   /     I thought of you, my garden
+    | |    |          `&gt; /\ &lt;`   ,,,     would be full...
+    \ \    /  @@@@    (o/\/\o)  {{{}}                 _ _
+     '\\//'  @@()@@  _ )    (    ~Y~       @@@@     _{ ' }_
+       ||     @@@@ _(_)_   wWWWw .oOOo.   @@()@@   { `.!.` }
+       ||     ,/  (_)@(_)  (___) OO()OO    @@@@  _ ',_/Y\_,'
+       ||  ,\ | /)  (_)\     Y   'OOOO',,,(\|/ _(_)_ {_,_}
+   |\  ||  |\\|// vVVVv`|/@@@@    _ \/{{}}}\| (_)@(_)  |  ,,,
+   | | ||  | |;,,,(___) |@@()@@ _(_)_| ~Y~ wWWWw(_)\ (\| {{{}}
+   | | || / / {{}}} Y  \| @@@@ (_)#(_) \|  (___)   |  \| /~Y~
+    \ \||/ /\\|~Y~ \|/  | \ \/  /(_) |/ |/   Y    \|/  |//\|/
+bkb\ `\\//`,.\|/|//.|/\\|/\\|,\|/ //\|/\|.\\\| // \|\\ |/,\|/
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+</pre>
+
+<header class="hero">
+  <img class="portrait" src="https://brennanday.neocities.org/assets/images/brennan-large-2026.jpg" width="180" height="132" alt="Brennan smiling, wearing glasses, a plaid shirt, and a beaded thunderbird pendant, with colourful prayer flags behind him.">
+  <div>
+    <h1 class="header"><span class="melon">🍈</span> <a href="https://brennan.day" rel="me">~brennan</a> @ melonland</h1>
+    <div class="bio">
+    <p>Queer Red River Métis writer &amp; web developer based in Calgary, Alberta (Treaty 7).<br>
+    Building accessible websites, writing lyric essays, and fostering community.<br>
+    Proud member of the indie web &amp; <a href="https://melonland.net">Melonland</a> community!</p>
+    </div>
+  </div>
+</header>
+
+<main class="melon-container">
+
+<h2><a href="https://brennan.day">Blog →</a></h2>
+
+<section class="section">
+<h2 class="header">👤 about me</h2>
+<p>Founder of <a href="https://berryhouse.ca">🍓 Berry House</a>, a values-driven web studio.<br>
+Independent author with <a href="https://brennanbrown.gumroad.com">nine books</a> and <a href="https://blog.brennanbrown.ca">400+ essays published.</a><br>
+Founder of <a href="https://writeclub.netlify.app">Write Club</a>, a creative collective for writers that grew to 100+ members over three years.<br>
+BA English (Hons.) from Mount Royal University.</p>
+<p>Also the creator of <a href="https://fanfiction.lol">fanfiction.lol</a> and <a href="https://folk.zone">Folk Zone</a>, and an organiser for the <a href="https://webwriterscollective.com">Web Writers' Collective</a>.</p>
+</section>
+
+<section class="section">
+<h2 class="header">⚡ /now</h2>
+<div class="now-list">
+<div class="now-item">• Writing full-time at <a href="https://brennan.day">brennan.day</a>: 321+ posts and 707,000+ words; it turned one on December 17</div>
+<div class="now-item">• Ending 2026 in maintenance mode: finishing admin, documenting servers, and planning a slower 2027</div>
+<div class="now-item">• Keeping <a href="https://fanfiction.lol">fanfiction.lol</a> healthy: +1,700 members as of December 2026, anti-spam filters, accessible themes, and tag work</div>
+<div class="now-item">• Maintaining <a href="https://folk.zone">Folk Zone</a> and broadcasting public-domain and Creative Commons audio on <a href="https://fm.brennan.day">brennan.fm</a></div>
+<div class="now-item">• Tidying pubnix homes, refreshing the tilde.town journal and Botany, and migrating to post-quantum keys</div>
+<div class="now-item">• Planning volume two of <em>Constellation of Living Stars</em>, writing a memoir about the craft of writing, and helping my Mom write an autobiography</div>
+<div class="now-item">• Daily journaling: 1,400,000+ words <a href="https://750words.com/person/brennan">since 2011</a></div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="header">🔗 find me</h2>
+<div class="links">
+<div class="link-item">• home: <a href="https://brennan.day" rel="me">brennan.day</a></div>
+<div class="link-item">• now page: <a href="https://brennan.day/now/">brennan.day/now/</a></div>
+<div class="link-item">• portfolio: <a href="https://brennanbrown.ca" rel="me">brennanbrown.ca</a></div>
+<div class="link-item">• cv: <a href="https://cv.brennanbrown.ca" rel="me">cv.brennanbrown.ca</a></div>
+<div class="link-item">• omg.lol: <a href="https://brennan.omg.lol" rel="me">@brennan</a></div>
+<div class="link-item">• mastodon: <a href="https://social.lol/@brennan" rel="me">@brennan@social.lol</a></div>
+<div class="link-item">• bluesky: <a href="https://bsky.app/profile/brennan.day" rel="me">@brennan.day</a></div>
+<div class="link-item">• code: <a href="https://github.com/brennanbrown" rel="me">github</a> / <a href="https://gitlab.com/brennankbrown" rel="me">gitlab</a> / <a href="https://codeberg.org/brennanbrown" rel="me">codeberg</a> / <a href="https://source.tube/brennan" rel="me">source.tube</a></div>
+<div class="link-item">• projects: <a href="https://fanfiction.lol" rel="me">fanfiction.lol</a> / <a href="https://folk.zone" rel="me">folk.zone</a> / <a href="https://fm.brennan.day" rel="me">brennan.fm</a></div>
+<div class="link-item">• tilde homes: <a href="https://tilde.town/~brennan" rel="me">town</a> / <a href="https://tilde.club/~brennan" rel="me">club</a> / <a href="gemini://tilde.pink/~brennan" rel="me">pink</a> / <a href="http://bren.sdf.org" rel="me">sdf</a> / <a href="https://cosmic.voyage/Genawaaboonagak" rel="me">cosmic</a> / <a href="https://envs.net/~brennan" rel="me">envs</a> / <a href="https://tilde.green/~brennan" rel="me">green</a></div>
+<div class="link-item">• dev.to: <a href="https://dev.to/brennan" rel="me">dev.to/brennan</a></div>
+<div class="link-item">• poetry: <a href="https://bkpoetry.com" rel="me">bkpoetry.com</a></div>
+<div class="link-item">• diary: <a href="https://brennanbrown.dreamwidth.org/" rel="me">dreamwidth</a></div>
+<div class="link-item">• email: <a href="mailto:mail@brennanbrown.ca" rel="me">mail@brennanbrown.ca</a></div>
+<div class="link-item">• xmpp: <a href="xmpp:brennan@omg.lol" rel="me">brennan@omg.lol</a></div>
+<div class="link-item">• chess: <a href="https://lichess.org/@/brennanbrown" rel="me">lichess.org/@/brennanbrown</a></div>
+<div class="link-item">• support: <a href="https://brennan.day/toonie-club">toonie club</a> / <a href="https://ko-fi.com/brennan" rel="me">ko-fi</a></div>
+</div>
+<p class="fine-print">Deleted: Discord, Twitter/X, Facebook, Instagram, Threads, Reddit.</p>
+</section>
+
+<div class="box">
+<p><strong>🌟 values:</strong> digital autonomy • accessibility • community • decolonization • indie web • creative expression</p>
+</div>
+
+<section class="section">
+<h2 class="header">💻 projects</h2>
+<p>Open-source themes for Eleventy, Jekyll, and Hugo.<br>
+Various tools for writers and creators.</p>
+<p>See <a href="https://github.com/brennanbrown">GitHub</a> for 20+ FOSS projects.</p>
+<div class="links">
+<div class="link-item">• <a href="https://calgarygroups.ca">Calgary Groups</a>: a wayfinder for Calgary organizations</div>
+<div class="link-item">• <a href="https://learnwebdev.fyi">LearnWebDev.fyi</a>: 1,600 free lessons restored from Flatiron's retired Learn.co curriculum</div>
+<div class="link-item">• <a href="https://github.com/brennanbrown/11ty-Indie-Web-Blog-Starter">IndieWeb 11ty Starter</a>: a minimal starter for a first IndieWeb blog</div>
+<div class="link-item">• <a href="https://gemtext.brennan.day">gemtext.brennan.day</a>: a Markdown-to-Gemtext converter/demaker</div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="header">small web writing</h2>
+<p>Recent small-web essays:</p>
+<ul>
+<li><a href="https://brennan.day/creating-and-hosting-a-gemini-capsule-with-sourcehut-and-lowdown/">Creating and Hosting a Gemini:// Capsule with sourcehut and lowdown</a></li>
+<li><a href="https://brennan.day/webmaster-a-manifesto-for-everyone/">WEBMASTER@: a manifesto for everyone</a></li>
+<li><a href="https://brennan.day/yes-buy-them-a-coffee-support-and-mutual-aid-on-the-indieweb/">Yes, Buy Them a Coffee: Support and Mutual Aid on the IndieWeb</a></li>
+<li><a href="https://brennan.day/oldnets-and-altnets-a-guide-to-building-a-low-spec-daily-internet-out-of-gemini-gopher-and-terminal-tools/">Oldnets and Altnets</a></li>
+</ul>
+</section>
+
+<img class="palette" src="https://tilde.town/~brennan/melonland/moonflower-palette.png" width="960" height="280" alt="The Moonflower dark-mode colour palette from brennan.day, showing greyscale base swatches and rainbow accent swatches with hexadecimal values." loading="lazy">
+
+<section class="section">
+<h2 class="header">🍈 around the everyone site</h2>
+<p>These five links are here partly because healthy pages need neighbours. Mostly, though, they're worth clicking:</p>
+<ul class="everyone-list">
+<li><a href="community-centre">community centre</a>: the hub</li>
+<li><a href="links">community links</a>: a big shelf of small-web places</li>
+<li><a href="playlist">playlist</a>: everyone's music</li>
+<li><a href="aquarium">aquarium</a>: fish, obviously</li>
+<li><a href="danceparty">dance party</a>: exactly what it says</li>
+</ul>
+</section>
+
+<section class="section">
+<h2 class="header">room tone</h2>
+<p>The room plays <a href="https://fm.brennan.day">brennan.fm</a>, my independent Internet radio stream: public-domain records, Creative Commons music, old-time radio dramas, and spoken word from the Internet Archive.</p>
+<audio controls autoplay preload="auto" aria-label="brennan.fm live stream">
+<source src="https://radio.brennan.page/listen/brennan_fm/radio.mp3" type="audio/mpeg">
+<p>Your browser does not support the audio element. <a href="https://radio.brennan.page/listen/brennan_fm/radio.mp3">Direct stream link</a>.</p>
+</audio>
+<p class="fine-print">Autoplay enabled, sorry!</p>
+</section>
+
+<section class="section">
+<h2 class="header">🍈 why melonland?</h2>
+<p>I believe in the power of personal websites and creative expression on the web.<br>
+Melonland represents everything I love about the internet: creativity, community, and the freedom to build something uniquely yours. The web should be weird, wonderful, and full of personality!</p>
+<p>If you have a MelonLand account, you're welcome to add a plant, a link, or a small strange artifact. That's what the everyone site is for!</p>
+</section>
+
+<div class="badge-row" role="group" aria-label="Site badges">
+  <img class="web-badge" src="https://tilde.town/~brennan/melonland/web-medallion-dark.png" width="64" height="64" alt="The transparent scalloped spiderweb logo for brennan.day." loading="lazy">
+  <img src="https://brennanday.neocities.org/assets/images/brennan-day.gif" width="88" height="31" alt="The 88 by 31 badge for brennan.day." loading="lazy">
+  <img class="everyone-badge" src="https://melonland.net/images/icons/everyone.gif" width="64" height="64" alt="An animated campfire icon for the MelonLand Everyone Site." loading="lazy">
+</div>
+
+<div class="footer">
+<p>Join the indie web revolution at <a href="https://melonland.net">melonland.net</a>!<br>
+Also find me on <a href="https://tilde.town/~brennan">tilde.town</a><br>
+last updated: 2026-12-20<br>
+built with ❤️ on Treaty 7 territory<br>
+have a wonderful day! 🍉</p>
+</div>
+</main>
+
+</body>
+</html>

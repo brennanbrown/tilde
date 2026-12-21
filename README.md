@@ -127,6 +127,19 @@ running since 2019) with a 199X aesthetic. Minimal box: no `micro`, no
 `byobu`; publishing is just `~/public_html`. Pages generated from
 `template/`.
 
+### [`melonland/`](melonland/): MelonLand Everyone Site
+
+Local source for [my MelonLand Everyone page](https://everyone.melonland.net/brennan).
+MelonLand pages are published manually by pasting `index.html` into the
+authenticated pad editor; this directory is not pushed by `sync.sh`.
+Raster assets hotlinked by the page are stored in
+[`town/public_html/melonland/`](town/public_html/melonland/) and deployed
+to `https://tilde.town/~brennan/melonland/` with:
+
+```sh
+rsync -avz town/public_html/melonland/ brennan@tilde.town:~/public_html/melonland/
+```
+
 ### [`template/`](template/): shared pubnix pages
 
 Source of truth for the accounts **green**, **cosmic**, **envs**, 

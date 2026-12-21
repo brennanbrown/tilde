@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">Moonflower colour palette</title>
+  <desc id="desc">The Moonflower dark-mode palette from brennan.day, with a greyscale base and rainbow accents.</desc>
+  <style>
+    text { font-family: "Comic Neue", "Comic Sans MS", cursive; }
+    .heading { font-size: 31px; font-weight: 700; letter-spacing: .02em; }
+    .subtitle, .label { font-size: 13px; }
+    .hex { font-size: 14px; font-weight: 700; text-anchor: middle; }
+    .tiny { font-size: 10px; text-anchor: middle; }
+  </style>
+
+  <rect width="960" height="280" fill="#121212"/>
+  <rect x="0" y="272" width="137.2" height="8" fill="#de8296"/>
+  <rect x="137.2" y="272" width="137.2" height="8" fill="#e8a468"/>
+  <rect x="274.4" y="272" width="137.2" height="8" fill="#ffd60a"/>
+  <rect x="411.6" y="272" width="137.2" height="8" fill="#39d353"/>
+  <rect x="548.8" y="272" width="137.2" height="8" fill="#00e5ff"/>
+  <rect x="686" y="272" width="137.2" height="8" fill="#86baff"/>
+  <rect x="823.2" y="272" width="136.8" height="8" fill="#cc99ff"/>
+
+  <text x="48" y="51" class="heading" fill="#f2f2f2">Moonflower</text>
+  <text x="48" y="75" class="subtitle" fill="#b3b3b3">dark mode</text>
+  <text x="48" y="103" class="label" fill="#b3b3b3">greyscale</text>
+
+  <rect x="48" y="113" width="56" height="34" fill="#121212" stroke="#404040"/>
+  <rect x="112" y="113" width="56" height="34" fill="#1a1a1a" stroke="#404040"/>
+  <rect x="176" y="113" width="56" height="34" fill="#212121" stroke="#404040"/>
+  <rect x="240" y="113" width="56" height="34" fill="#f2f2f2"/>
+  <rect x="304" y="113" width="56" height="34" fill="#b3b3b3"/>
+  <rect x="368" y="113" width="56" height="34" fill="#404040"/>
+  <text x="76" y="162" class="tiny" fill="#b3b3b3">#121212</text>
+  <text x="140" y="162" class="tiny" fill="#b3b3b3">#1a1a1a</text>
+  <text x="204" y="162" class="tiny" fill="#b3b3b3">#212121</text>
+  <text x="268" y="162" class="tiny" fill="#b3b3b3">#f2f2f2</text>
+  <text x="332" y="162" class="tiny" fill="#b3b3b3">#b3b3b3</text>
+  <text x="396" y="162" class="tiny" fill="#b3b3b3">#404040</text>
+
+  <text x="48" y="193" class="label" fill="#b3b3b3">rainbow accents</text>
+  <rect x="48" y="203" width="112" height="57" rx="7" fill="#de8296"/>
+  <rect x="172" y="203" width="112" height="57" rx="7" fill="#e8a468"/>
+  <rect x="296" y="203" width="112" height="57" rx="7" fill="#ffd60a"/>
+  <rect x="420" y="203" width="112" height="57" rx="7" fill="#39d353"/>
+  <rect x="544" y="203" width="112" height="57" rx="7" fill="#00e5ff"/>
+  <rect x="668" y="203" width="112" height="57" rx="7" fill="#86baff"/>
+  <rect x="792" y="203" width="112" height="57" rx="7" fill="#cc99ff"/>
+  <text x="104" y="237" class="hex" fill="#121212">#de8296</text>
+  <text x="228" y="237" class="hex" fill="#121212">#e8a468</text>
+  <text x="352" y="237" class="hex" fill="#121212">#ffd60a</text>
+  <text x="476" y="237" class="hex" fill="#121212">#39d353</text>
+  <text x="600" y="237" class="hex" fill="#121212">#00e5ff</text>
+  <text x="724" y="237" class="hex" fill="#121212">#86baff</text>
+  <text x="848" y="237" class="hex" fill="#121212">#cc99ff</text>
+</svg>
