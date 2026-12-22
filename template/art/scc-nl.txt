@@ -1,0 +1,115 @@
+ _______________________________________________________________
+|[+]::::::: softer computing club - july_digestif.txt ::::[v1.4]|
+|===============================================================|
+|                                                               |
+|  ┌─┐┌─┐┌─┐┌┬┐┌─┐┬─┐  ┌─┐┌─┐┌┬┐┌─┐┬ ┬┌┬┐┬┌┐┌┌─┐  ┌─┐┬  ┬ ┬┌┐   |
+|  └─┐│ │├┤  │ ├┤ ├┬┘  │  │ ││││├─┘│ │ │ │││││ ┬  │  │  │ │├┴┐  |
+|  └─┘└─┘└   ┴ └─┘┴└─  └─┘└─┘┴ ┴┴  └─┘ ┴ ┴┘└┘└─┘  └─┘┴─┘└─┘└─┘  |
+|                                                               |
+|  ~~~~~~~~~~~~~~~~~~~~~> july digestif <~~~~~~~~~~~~~~~~~~~~~  |
+|                                                               |
+|---------------------------------------------------------------|
+| : : : :                                               : : : : |
+|. . . .  welcome to the softer computing club digestif  . . . .|
+| : : : :   a monthly list of updates & announcements   : : : : |
+|. . . .                                                 . . . .|
+|---------------------------------------------------------------|
+|                                                               |
+|        if you are reading this, you are a club member*        |
+|                                                               |
+|                     thanks for joining :^)                    |
+|                                                               |
+|      * options: free, supporters ($10), townsfolk ($20)       |
+|                                                               |
+|---------------------------------------------------------------|
+|.:.:.:.:.:.:.:.:.:.: ~> some happenings <~ :.:.:.:.:.:.:.:.:.:.|
+|---------------------------------------------------------------|
+|                                                               |
+|     this month, five of us got together to work on our        |
+|     softer town construction sites at NeighbourSpace and      |
+|     the Compost Ed Centre over snacks and tea                 |
+|                                                               |
+|---------------------------------------------------------------|
+|                                                               |
+|     on july 19th, nine of us met at the Compost Education     |
+|     Centre to tinker with PlantStudio in a strawbale room     |
+|                                                               |
+|---------------------------------------------------------------|
+|                                                               |
+|     on july 24th, two of us attended the 'Resurrect Your      |
+|     Laptop with Linux' workshop at UVic, where we tinkered,   |
+|     chatted, and brought an old ZenBook back to life          |
+|                                                               |
+|---------------------------------------------------------------|
+|.:.:.:.:.:.:.:.:.:.: ~> an announcement <~ :.:.:.:.:.:.:.:.:.:.|
+|---------------------------------------------------------------|
+|                                                               |
+|    this is the last digestif of the year. softer computing    |
+|    club is evolving, and future updates will arrive in        |
+|    other formats at irregular intervals...                    |
+|                                                               |
+|    stay tuned ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~*    |
+|                                                               |
+|---------------------------------------------------------------|
+|['26] :. 🜁 .: 🜃 :. 🜄 .: 🜚 :. 🜛 .: 🜟 :. 🜣 .:. 🜔 .:. [page 1/2]|
+ ---------------------------------------------------------------
+
+ _______________________________________________________________
+|[+]::::::: softer computing club - july_digestif.txt ::::[v1.4]|
+|===============================================================|
+|.:.:.:.:.:.:.:.:.:. ~> upcoming events <~ :.:.:.:.:.:.:.:.:.:.:|
+|---------------------------------------------------------------|
+|           |                           |                       |
+|    8.6    |    scc @ NeighbourSpace   |  towwwn construction  |
+|           |                           |                       |
+|---------------------------------------------------------------|
+|           |                           |                       |
+|    8.8    |      HTML day 2026        |   HTML day returns!   |
+|           |                           |                       |
+|---------------------------------------------------------------|
+|           |                           |                       |
+|    8.13   |   HCL (UVic) field trip   |   visiting old PCs    |
+|           |                           |                       |
+|---------------------------------------------------------------|
+|           |                           |                       |
+|    8.20   | scc @ the central library |  towwwn construction  |
+|           |                           |                       |
+|---------------------------------------------------------------|
+|\/\/\/\/\/\/\/\ future events will be listed at /\/\/\/\/\/\/\/|
+|---------------- - - - - - - - - - - - - - - - ----------------|
+|☉><><><><><><><> www.softercomputing.com/events <><><><><><><><|
+|===============================================================|
+|                                                      |        |
+|                                                      |        |
+|               _ ._ _|   _ ._   _|_|_  _       _|_    ✴︎        |
+|          \/\/(_)| (_|  (_)| |   | | |}_  \/\/}_|_)            |
+|                                                               |
+|                                                               |
+|---------------------------------------------------------------|
+|                                                               |
+|      "Under the spell of the Magic Commons,                   |
+|                                                               |
+|      All work becomes occult knowledge,                       |
+|                                                               |
+|      All author becomes a witch in the shape of a bird,       |
+|                                                               |
+|      All spectator a worm awaiting transformation.            |
+|      *                                                        |
+|                                                               |
+|      Under the spell of this license,                         |
+|                                                               |
+|      All knowledge becomes revealed,                          |
+|                                                               |
+|      All revelation a bird song at dawn,                      |
+|                                                               |
+|      And every bird, once worm, a spell-casting witch.        |
+|      *                                                 "      |
+|                                                               |
+|      ~ Charlotte Muniken, "* Magic Commons Spell *"           |
+|        (https://wiki.paracosmos.press/Magic_Commons)          |
+|                                                               |
+|---------------------------------------------------------------|
+|['26] :. 🜁 .: 🜃 :. 🜄 .: 🜚 :. 🜛 .: 🜟 :. 🜣 .:. 🜔 .:. [page 2/2]|
+ ---------------------------------------------------------------
+
+ 

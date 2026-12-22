@@ -1,0 +1,41 @@
+# gathio
+
+[Create an event](https://gath.io/)
+
+## softer computing club & friends
+
+- **Public link:** <https://gath.io/group/biO0n0x41hYY8ZaAeklO9>
+- **ICS feed:** <https://gath.io/group/biO0n0x41hYY8ZaAeklO9/feed.ics>
+
+Paste the ICS URL into your calendar app to subscribe to a live feed of events from this group.
+
+- Subscribe to updates
+- Export as ICS
+- Switch to editing mode
+
+### About
+
+> `__________________________________________________________________________`
+> `*   --<  events directly related and adjacent to scc will be posted here |`
+> `'------------------------------------------------------------------------'`
+
+### Upcoming events
+
+#### December 2026
+
+- **Softer Sanctuary Sunday crafting session** — Softer Drink — December 13, 2026
+- **softer computing club at Inky's** — Inky's Artspace (1298 Gladstone Avenue) — December 15, 2026
+- **Build a basic AI-free website from scratch: an introduction to HTML and CSS** — UVic - Digital Scholarship Commons A308 — December 18, 2026
+
+### Past events
+
+#### December 2026
+
+- **Environmental Impact of AI workshop** — UVic Digital Scholarship Commons A308 — December 7, 2026
+- **Pattern Club** — Little Fernwood (Little Gladstone Studio) — December 7, 2026
+
+---
+
+Gathio · Privacy Policy
+
+Gathio version 1.7.0 · GitHub · Made with by Raphael and contributors
