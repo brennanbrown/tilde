@@ -18,10 +18,12 @@
 **/.muttrc
 
 # Mail
+**/dead.letter
 **/mbox
 **/mail/
 **/Mail/
 **/.mail/
+**/vmail/
 
 # Logs & shell history
 **/.bash_history
@@ -37,6 +39,7 @@
 # Caches & generated junk
 **/.cache/
 **/eln-cache/
+**/.terminfo.cdb
 
 # Private notes & generated site (kept local only)
 /wiki/

@@ -20,6 +20,6 @@ rsync -az --timeout=60 --delete --exclude-from=sync.excludes brennan@rw.rs:~/ rw
 # SDF does not permit rsync for this account class; pull via tar over SSH.
 # ~/gopher and ~/html are symlinks outside $HOME. Contents are pulled into
 # sdf/gopher/ and sdf/html/, and symlinks are excluded.
-ssh sdf.org 'tar czf - -C ~ --exclude=./gopher --exclude=./html .' | tar xzf - -C sdf/
+ssh sdf.org 'tar czf - -C ~ --exclude=./gopher --exclude=./html --exclude=./vmail --exclude=./.terminfo.cdb .' | tar xzf - -C sdf/
 ssh sdf.org 'tar czf - -C /ftp/pub/users/bren .' | tar xzf - -C sdf/gopher/
 ssh sdf.org 'tar czf - -C /www/af/b/bren .' | tar xzf - -C sdf/html/

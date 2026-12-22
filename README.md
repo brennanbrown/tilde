@@ -205,8 +205,9 @@ directories and webrings:
 - **sdf** doesn't allow rsync for this account class, so it pulls via
   `ssh ... tar`. The `~/gopher` and `~/html` symlinks are excluded from
   the home tarball so re-syncs do not overwrite the
-  [`gopher/`](sdf/gopher/)/[`html/`](sdf/html/) dirs. Deploy a changed
-  page with `cat file | ssh bren@sdf.org 'cat > ~/html/file'`.
+  [`gopher/`](sdf/gopher/)/[`html/`](sdf/html/) dirs; `~/vmail` and the
+  generated `.terminfo.cdb` are excluded as credentials/tool clutter.
+  Deploy a changed page with `cat file | ssh bren@sdf.org 'cat > ~/html/file'`.
 
 ## Not tracked
 
