@@ -28,16 +28,31 @@ smaller modern alternatives for encryption and signatures. If you have the
 matching tool installed, you can encrypt a message that only I can read, or
 check that a file claiming to be from me really is.</p>
 
+<p>NOTE: Following the <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">NSA's
+December 2026 advisory</a>, I am migrating away from 256-bit elliptic-curve
+keys. I've added a hybrid ML-DSA SSH key and RSA-3072/PQC OpenPGP certificates.
+My Ed25519, Cosign, and Minisign keys lower on this page are retained for
+verifying older signatures.</p>
+
 <h2>SSH</h2>
 
 <div class="key">
-<p>For <a href="mailto:mail@brennanbrown.ca">mail@brennanbrown.ca</a></p>
-<pre><code>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGe/Bq/IFGbxdVOcf0l7jLHIbHilVLljMdkm10C2ownl mail@brennanbrown.ca</code></pre>
+<p>For <a href="mailto:mail@brennanbrown.ca">mail@brennanbrown.ca</a>, prefer
+the hybrid ML-DSA key where supported
+(fingerprint: <code>SHA256:idbO3DyHiWLPx27qpS47OainaLhpWvDkrwOwylgYqpM</code>)</p>
+<pre><code>ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVAFPGaVz6K1WWNpbAihYLVevFjqgREaq5MPQ0vw3mdxubREgn6Td2ptMFzjP7YZCsbifuIbB00m+Lo6uaazk5ujIet9/w75aE+ikk1yFKdjGm084jVKDpcVr354b2J9jbUiXASAB4VgmByDQnIqKAyS9Jxrm0bgskYf5gChS+qFwSbeLQJVJPOAWhyeouKXyGDFEIYuBNDrSJhEdcDfWwFKQDJTFijlyjMO2OX6Yinwt46SUEsEZDH9Wrz6tvMfe/i5wb89/J/Y0EaXgUBbdj5CW5pVCxLGtpBijN6iYGdXbCmlz1ZCDSsDg1C8Rm4mll8RuGTKLoMrOIsghQzxUwECllUIvCGfllmsnxcBTmBxOEilV4/l/KfQ34vGdnO0kx+L3X/NttKFVZt280sT3jKED5+8L/mBygpV+JDFwfp+AavXCSDaYKtuv4Jo7Tq9tHSaWEs/UDGSGAYqBslZVc8UTmADyUEUtYwKCDtZkV7NAdyeW0cz1+Yjp16ND6YQMHzq2D2y+9/Pkc3lO3ApN3TtkerBQ0o/Um0MuoFUaYnUMFwIKNNWb43yCFETGrP6i5rL1ck5qQkWH8MTB/zKjNFdWudRilXixdTxUQmcrXHw91CznYmVjaJYAWjPJ7GCy3laQiXXv7kEbqmZ/Bpb0XovypfYDzfaPwWtf1OBuIY3FJx3hlEpir/y4e2UxclZx9cKclyYeOg7i8ig+IDJe0RsWyRmPKegSZLIKvBt1BuX/BcKGrUBQ8jAgOPsyH17CYcP7qBcuSSCOuP73ngh7os7Q6Zw/v67O+XqxkWGaMDx1BegJnmUm86nnDPRCJXXLZFD1ellH1oJcVtvAxnfwEWMT3W/4VEVMosgoplDOSEfwpC8iUTe2yhPMjZxM+9p0qVEKxDCgG7lEu2V+iK8EcK+IsP2TFaVrVwsMD6KVOIumkdPy8zF7iHtmta3C0jPMgmY88EUcaBzL0TIHSdzPYrPRIhLUkWDkfoLRj9yvoYTF1WxBR1BHJxZcXA7Jfgo/vmla1YGS6GAbDV/ccpEedYHABDe+gj+FiVdl8p11wwL5gxItmrlsh7WT74FFSz+C9ui4dXNwhUQ6lOEb+clBGUxVTeIZvfJEfiA9bZI3dWJnDdVtpFLLh8dEDOPLc8Qh65o0mbROWvS7du8mZw+d5ZxQxddqRfM89kUmtTHBfjNP4/1c3G2/hfIKQKx97nb0sanfA91dljfCcMaoNEOkOl1CRyQZldpCVtqxCX3WYW8Rf6xDqpj3a6mIOqJISAuc9+3qwlIAzMIUM0+or07h/uG77t4ukl4OWXNVkV68+iDSyLi9m2LEwQB8UN+ftYARH28/nzZwviyAFl00yZ1kxhPGU6Myd+K16qxwVjeOlTZZnA7T/KkplIE6zqwMmzSVoozAeJMRlAGxcObvz8c8CLNXpTz5urVty5E7cMHuqa0MwbnhXBXUasteR2aJiWtVlWZW16Gb/pxVLTfHiCbDTFV0FudhuhvDP1UHkbRGFQ4ARfitFqhmHO7O4RaOAAZYwgyF5jSThB06lBop/BRYSOzxQoyQ6Djym9DNE3gaEjbUPBwsDMENpt+rq84jmmWr75ZfjX6N8n4E+I8hUIL35wP5h5A2zbkrsArrWK4HA7NDcddPruK+LMQBoMPSzFhHYjwCEZ9xy6uH2jUqdwWjH+WQ9ouW+msAlivDYRnLGOKhzBsYzsJoHSPArgWKL2f+YXCAElwoRVn+tRMrZibsntDhsD7byPwel0W1FZC841XwWh46y0N/2EFgMO/ME7hWUk mail@brennanbrown.ca</code></pre>
 </div>
 
 <div class="key">
-<p>For <a href="mailto:brennan@omg.lol">brennan@omg.lol</a></p>
-<pre><code>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAYU6lvu3nmR49iW0mK/Lrqs4P02ouw2wZq1Sa5LkU2v brennan@omg.lol</code></pre>
+<p>Interim RSA-3072 key
+(fingerprint: <code>SHA256:UVH1h6D+eJASxYsE21gYveYLu3TrHOlxk8hw47afhAo</code>)</p>
+<pre><code>ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCns8mCXHOMONY+cWp+bGaTBQYikTLoqHVqfQvgwLPaiCkZhI5tD38BKSoU+FVRg+mUBs1WvmJd8fC9L7X9FBdZsclMi4nOLHj1gcbhX2z93rjLolYqF4KPspLV68Apcfd8OdA8Nbmca6kAWap7b8cXjw6PFg684c/kgKLUGyfOqrcmavjKpRVVv5pnnPNpQPOKFwRJ1i0UDj/rDPGkI2AeEBCGfueAFNqbvattXeT3iYRm0+gOqYEKRpy+fL3TBHS6f9MBEChAFyiwW9wB1qDjDD+tT6WHlMHIpYyPzYUFebOWtqIZu7lU5easTPyfRtRfVPNA4/EhEYOgDfqVrurKHvhLYQSCpI43FIxa08I6GYzWswniUsPHSUT3JIYjm553Qz7+p+25bviQ8R6eqnd/+Gj3ZIUAHarZ9yx9O5Afe6/CUnL6IX2cHwHvJG7YaRpZEsnZM2nQp4HGUBDVXYlazs7Lt7t5RTluLFm65iRNygr9hvAzbfhanKsmztHBE/8= mail@brennanbrown.ca</code></pre>
+</div>
+
+<div class="key">
+<p>Legacy Ed25519 key, as a fallback
+(fingerprint: <code>SHA256:wgnlR6O+UEFBsIcQt8hB6kioEghiAFESOE7GUr0IahY</code>)</p>
+<pre><code>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGe/Bq/IFGbxdVOcf0l7jLHIbHilVLljMdkm10C2ownl mail@brennanbrown.ca</code></pre>
 </div>
 
 <h2>PGP</h2>
@@ -49,10 +64,115 @@ verification with plain-text support. To send me encrypted mail, import the key
 below, check that the fingerprint matches, then encrypt to
 <a href="mailto:mail@brennanbrown.ca">mail@brennanbrown.ca</a>. New to PGP?
 The FSF's <a href="https://emailselfdefense.fsf.org/">Email Self-Defense</a>
-is a good start.
+is a good start.</p>
 
 <div class="key">
-<p>For <a href="mailto:mail@brennanbrown.ca">mail@brennanbrown.ca</a>
+<p>For <a href="mailto:mail@brennanbrown.ca">mail@brennanbrown.ca</a>, prefer
+this RSA-3072 certificate. Also contains a GnuPG Kyber/ML-KEM hybrid encryption
+subkey for post-quantum-capable OpenPGP implementations
+(fingerprint: <code>E61D 2BE0 78AF 1A4E 8C5E C072 2715 F0ED FFA4 A8B9</code>)</p>
+<pre><code>-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+=eSoO
+-----END PGP PUBLIC KEY BLOCK-----</code></pre>
+</div>
+
+<div class="key">
+<p>Legacy Ed25519/Cv25519 certificate, for verifying older signatures and
+decrypting messages
 (fingerprint: <code>4AFD 9774 8B3A A4E6 216F A061 F515 013E CE98 0AE2</code>)</p>
 <pre><code>-----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -81,7 +201,7 @@ D9tgDw==
 
 <h2>Cosign</h2>
 <div class="key">
-<p>Public key (container and artifact signatures)</p>
+<p>Legacy ECDSA P-256 key, for verifying older signatures</p>
 <pre><code>-----BEGIN PUBLIC KEY-----
 MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEcpq+leTNpFEZNDKuhYuZU23PxG1A
 JvUTTkWGPbqdaMv+5RlLyxE+WWsr6F1xbkoXaRkaIERN57i5nvfgiE+Okw==
@@ -90,13 +210,18 @@ JvUTTkWGPbqdaMv+5RlLyxE+WWsr6F1xbkoXaRkaIERN57i5nvfgiE+Okw==
 
 <h2>Minisign</h2>
 <div class="key">
-<p>Public key (<code>minisign -Vm file -P &lt;key&gt;</code>)</p>
+<p>Legacy Ed25519 key, for verifying older signatures
+(<code>minisign -Vm file -P &lt;key&gt;</code>)</p>
 <pre><code>RWT/WMHDrmSSxgM1vYt24hxqczz6U++fnfGo+YmV9f5MYyFXitwO4m5B</code></pre>
 </div>
 
 <h2>Keyoxide</h2>
 <div class="key">
-<p>Identity proof</p>
+<p>Current transition key</p>
+<pre><code>openpgp4fpr:E61D2BE078AF1A4E8C5EC0722715F0EDFFA4A8B9</code></pre>
+</div>
+<div class="key">
+<p>Legacy key</p>
 <pre><code>openpgp4fpr:4AFD97748B3AA4E6216FA061F515013ECE980AE2</code></pre>
 </div>
 </main>
