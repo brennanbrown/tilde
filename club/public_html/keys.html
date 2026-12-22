@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>🔑 Keys | ~brennan @ tilde.club</title>
+<style type="text/css">
+  body {
+	    background-color: #282828;
+    color: #ebdbb2;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 20px;
+    max-width: 80ch;
+    margin: 0 auto;
+  }
+  a {
+	    color: #83a598;
+    text-decoration: wavy underline;
+    text-decoration-thickness: 1px;
+  }
+  a:hover {
+	    text-decoration: underline;
+    color: #fabd2f;
+  }
+  .ascii-art {
+	    background: linear-gradient(90deg, #fb4934, #fe8019, #fabd2f, #b8bb26, #8ec07c, #83a598, #d3869b);
+    color: #111111;
+    white-space: pre;
+    font-size: 12px;
+    line-height: 1.2;
+    font-weight: bold;
+    width: 475px;
+  }
+  .section {
+	    margin: 20px 0;
+    border-left: 2px solid #d79921;
+    padding-left: 15px;
+  }
+  .header {
+	    color: #ebdbb2;
+    font-weight: bold;
+    padding: 3px;
+  }
+  .bio {
+	    color: #ebdbb2;
+    margin: 15px 0;
+  }
+  .links {
+	    margin: 15px 0;
+  }
+  .link-item {
+	    margin: 5px 0;
+  }
+  .now-item {
+	    margin: 8px 0;
+    color: #ebdbb2;
+  }
+  .footer {
+	    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #665c54;
+    color: #a89984;
+    font-size: 12px;
+  }
+  .box {
+	    border: 1px solid #d79921;
+    padding: 10px;
+    margin: 15px 0;
+    background: #32302f;
+  }
+  .box p {
+	    color: #fabd2f;
+  }
+  .tilde-widgets {
+	    margin: 30px 0;
+    padding: 20px;
+    background: #32302f;
+    border: 1px solid #665c54;
+    text-align: center;
+  }
+  .tilde-widgets iframe,
+  .tilde-widgets img {
+	    margin: 10px;
+  }
+  .link-item:nth-child(odd) a {
+	    color: #8ec07c;
+  }
+  .link-item:nth-child(even) a {
+	    color: #fabd2f;
+  }
+  .link-item:nth-child(3n) a {
+	    color: #fe8019;
+  }
+  .link-item:nth-child(4n) a {
+	    color: #d3869b;
+  }
+  .link-item:nth-child(5n) a {
+	    color: #83a598;
+  }
+  .link-item:nth-child(6n) a {
+	    color: #fb4934;
+  }
+  .link-item:nth-child(7n) a {
+	    color: #b8bb26;
+  }
+  pre.code{border:1px dashed #665c54;padding:8px;overflow-x:auto;font-size:.8em;max-width:100%}
+  .key-block{border:1px solid #665c54;border-radius:6px;margin:15px 0;overflow:hidden;background:#32302f}
+  .key-block .key-label{margin:0;padding:.4em .9em;background:#3c3836;color:#fabd2f;font-weight:bold;font-size:.85em}
+  .key-block pre{margin:0;padding:8px;overflow-x:auto;font-size:.8em;max-width:100%}
+</style>
+</head>
+<body>
+
+<pre class="ascii-art">
+         ,            __ \/ __
+     /\^/`\          /o \{}/ o\   If I had a flower for each time
+    | \/   |         \   ()   /     I thought of you, my garden
+    | |    |          `> /\ <`   ,,,     would be full...
+    \ \    /  @@@@    (o/\/\o)  {{{}}                 _ _
+     '\\//'  @@()@@  _ )    (    ~Y~       @@@@     _{ ' }_
+       ||     @@@@ _(_)_   wWWWw .oOOo.   @@()@@   { `.!.` }
+       ||     ,/  (_)@(_)  (___) OO()OO    @@@@  _ ',_/Y\_,'
+       ||  ,\ | /)  (_)\     Y   'OOOO',,,(\|/ _(_)_ {_,_}
+   |\  ||  |\\|// vVVVv`|/@@@@    _ \/{{}}}\| (_)@(_)  |  ,,,
+   | | ||  | |;,,,(___) |@@()@@ _(_)_| ~Y~ wWWWw(_)\ (\| {{{}}
+   | | || / / {{}}} Y  \| @@@@ (_)#(_) \|  (___)   |  \| /~Y~
+    \ \||/ /\\|~Y~ \|/  | \ \/  /(_) |/ |/   Y    \|/  |//\|/
+bkb\ `\\//`,.\|/|//.|/\\|/\\|,\|/ //\|/\|.\\\| // \|\\ |/,\|/
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+</pre>
+
+<h1 class="header">🌈 ~brennan @ <a href="https://tilde.club">tilde.club</a></h1>
+
+<h2><a href="index.html">&larr; home</a></h2>
+
+<div class="section">
+<h2 class="header">&#128273; Keys</h2>
+<p>My public keys, used for encrypting messages to me and verifying my identity
+online. Different tools use different key formats: SSH keys prove control of an
+account, PGP keys encrypt and sign email, and age, Cosign, and Minisign are
+smaller modern alternatives for encryption and signatures. If you have the
+matching tool installed, you can encrypt a message that only I can read, or
+check that a file claiming to be from me really is.</p>
+
+<p>NOTE: Following the <a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">NSA's
+December 2026 advisory</a>, I am migrating away from 256-bit elliptic-curve
+keys. I've added a hybrid ML-DSA SSH key and RSA-3072/PQC OpenPGP certificates.
+My Ed25519, Cosign, and Minisign keys lower on this page are retained for
+verifying older signatures.</p>
+
+<div class="key-block">
+<p class="key-label">ssh &middot; mail@brennanbrown.ca &middot; hybrid ML-DSA (preferred) &middot; SHA256:idbO3DyHiWLPx27qpS47OainaLhpWvDkrwOwylgYqpM</p>
+<pre>ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVAFPGaVz6K1WWNpbAihYLVevFjqgREaq5MPQ0vw3mdxubREgn6Td2ptMFzjP7YZCsbifuIbB00m+Lo6uaazk5ujIet9/w75aE+ikk1yFKdjGm084jVKDpcVr354b2J9jbUiXASAB4VgmByDQnIqKAyS9Jxrm0bgskYf5gChS+qFwSbeLQJVJPOAWhyeouKXyGDFEIYuBNDrSJhEdcDfWwFKQDJTFijlyjMO2OX6Yinwt46SUEsEZDH9Wrz6tvMfe/i5wb89/J/Y0EaXgUBbdj5CW5pVCxLGtpBijN6iYGdXbCmlz1ZCDSsDg1C8Rm4mll8RuGTKLoMrOIsghQzxUwECllUIvCGfllmsnxcBTmBxOEilV4/l/KfQ34vGdnO0kx+L3X/NttKFVZt280sT3jKED5+8L/mBygpV+JDFwfp+AavXCSDaYKtuv4Jo7Tq9tHSaWEs/UDGSGAYqBslZVc8UTmADyUEUtYwKCDtZkV7NAdyeW0cz1+Yjp16ND6YQMHzq2D2y+9/Pkc3lO3ApN3TtkerBQ0o/Um0MuoFUaYnUMFwIKNNWb43yCFETGrP6i5rL1ck5qQkWH8MTB/zKjNFdWudRilXixdTxUQmcrXHw91CznYmVjaJYAWjPJ7GCy3laQiXXv7kEbqmZ/Bpb0XovypfYDzfaPwWtf1OBuIY3FJx3hlEpir/y4e2UxclZx9cKclyYeOg7i8ig+IDJe0RsWyRmPKegSZLIKvBt1BuX/BcKGrUBQ8jAgOPsyH17CYcP7qBcuSSCOuP73ngh7os7Q6Zw/v67O+XqxkWGaMDx1BegJnmUm86nnDPRCJXXLZFD1ellH1oJcVtvAxnfwEWMT3W/4VEVMosgoplDOSEfwpC8iUTe2yhPMjZxM+9p0qVEKxDCgG7lEu2V+iK8EcK+IsP2TFaVrVwsMD6KVOIumkdPy8zF7iHtmta3C0jPMgmY88EUcaBzL0TIHSdzPYrPRIhLUkWDkfoLRj9yvoYTF1WxBR1BHJxZcXA7Jfgo/vmla1YGS6GAbDV/ccpEedYHABDe+gj+FiVdl8p11wwL5gxItmrlsh7WT74FFSz+C9ui4dXNwhUQ6lOEb+clBGUxVTeIZvfJEfiA9bZI3dWJnDdVtpFLLh8dEDOPLc8Qh65o0mbROWvS7du8mZw+d5ZxQxddqRfM89kUmtTHBfjNP4/1c3G2/hfIKQKx97nb0sanfA91dljfCcMaoNEOkOl1CRyQZldpCVtqxCX3WYW8Rf6xDqpj3a6mIOqJISAuc9+3qwlIAzMIUM0+or07h/uG77t4ukl4OWXNVkV68+iDSyLi9m2LEwQB8UN+ftYARH28/nzZwviyAFl00yZ1kxhPGU6Myd+K16qxwVjeOlTZZnA7T/KkplIE6zqwMmzSVoozAeJMRlAGxcObvz8c8CLNXpTz5urVty5E7cMHuqa0MwbnhXBXUasteR2aJiWtVlWZW16Gb/pxVLTfHiCbDTFV0FudhuhvDP1UHkbRGFQ4ARfitFqhmHO7O4RaOAAZYwgyF5jSThB06lBop/BRYSOzxQoyQ6Djym9DNE3gaEjbUPBwsDMENpt+rq84jmmWr75ZfjX6N8n4E+I8hUIL35wP5h5A2zbkrsArrWK4HA7NDcddPruK+LMQBoMPSzFhHYjwCEZ9xy6uH2jUqdwWjH+WQ9ouW+msAlivDYRnLGOKhzBsYzsJoHSPArgWKL2f+YXCAElwoRVn+tRMrZibsntDhsD7byPwel0W1FZC841XwWh46y0N/2EFgMO/ME7hWUk mail@brennanbrown.ca</pre>
+</div>
+<div class="key-block">
+<p class="key-label">ssh &middot; mail@brennanbrown.ca &middot; RSA-3072 (interim) &middot; SHA256:UVH1h6D+eJASxYsE21gYveYLu3TrHOlxk8hw47afhAo</p>
+<pre>ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCns8mCXHOMONY+cWp+bGaTBQYikTLoqHVqfQvgwLPaiCkZhI5tD38BKSoU+FVRg+mUBs1WvmJd8fC9L7X9FBdZsclMi4nOLHj1gcbhX2z93rjLolYqF4KPspLV68Apcfd8OdA8Nbmca6kAWap7b8cXjw6PFg684c/kgKLUGyfOqrcmavjKpRVVv5pnnPNpQPOKFwRJ1i0UDj/rDPGkI2AeEBCGfueAFNqbvattXeT3iYRm0+gOqYEKRpy+fL3TBHS6f9MBEChAFyiwW9wB1qDjDD+tT6WHlMHIpYyPzYUFebOWtqIZu7lU5easTPyfRtRfVPNA4/EhEYOgDfqVrurKHvhLYQSCpI43FIxa08I6GYzWswniUsPHSUT3JIYjm553Qz7+p+25bviQ8R6eqnd/+Gj3ZIUAHarZ9yx9O5Afe6/CUnL6IX2cHwHvJG7YaRpZEsnZM2nQp4HGUBDVXYlazs7Lt7t5RTluLFm65iRNygr9hvAzbfhanKsmztHBE/8= mail@brennanbrown.ca</pre>
+</div>
+<div class="key-block">
+<p class="key-label">ssh &middot; mail@brennanbrown.ca &middot; ed25519 (legacy fallback) &middot; SHA256:wgnlR6O+UEFBsIcQt8hB6kioEghiAFESOE7GUr0IahY</p>
+<pre>ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGe/Bq/IFGbxdVOcf0l7jLHIbHilVLljMdkm10C2ownl mail@brennanbrown.ca</pre>
+</div>
+<div class="key-block">
+<p class="key-label">pgp &middot; mail@brennanbrown.ca &middot; RSA-3072 + ML-KEM subkey (preferred) &middot; E61D 2BE0 78AF 1A4E 8C5E C072 2715 F0ED FFA4 A8B9</p>
+<pre>-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+=eSoO
+-----END PGP PUBLIC KEY BLOCK-----</pre>
+</div>
+<div class="key-block">
+<p class="key-label">pgp &middot; ed25519/cv25519 (legacy, verify old signatures) &middot; 4AFD 9774 8B3A A4E6 216F A061 F515 013E CE98 0AE2</p>
+<pre>-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mDMEarSMzRYJKwYBBAHaRw8BAQdAiHoIwes83UMLKbVdKfK31bNCU/JUb3fuMVq5
+NG0ASbG0LEJyZW5uYW4gS2VubmV0aCBCcm93biA8bWFpbEBicmVubmFuYnJvd24u
+Y2E+iK8EExYKAFcWIQRK/Zd0izqk5iFvoGH1FQE+zpgK4gUCarSMzRsUgAAAAAAE
+AA5tYW51MiwyLjUrMS4xMiwwLDMCGwMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcC
+F4AACgkQ9RUBPs6YCuLqtAD+PkJFHo6IidTMpkkSmqVW+ae7fWJpxge7bXmkcAgv
+NEcA/ifc//oBlMCEZF4EJjcJXq9Xmapc3hFP6VLTmG1RcpcBuDgEarSMzRIKKwYB
+BAGXVQEFAQEHQKSqiLEikiYkSxxAihXKyfSveoPU17o57+r6JhQfUWYBAwEIB4iU
+BBgWCgA8FiEESv2XdIs6pOYhb6Bh9RUBPs6YCuIFAmq0jM0bFIAAAAAABAAObWFu
+dTIsMi41KzEuMTIsMCwzAhsMAAoJEPUVAT7OmAriuc4A/jSmkW/kBlziOZzzhkjr
+JKbuKKgIJczSvNmuhhCoYzkBAP91k3iPetpMp51fX8kPG8IwGqzgHwJZv78qmSz4
+D9tgDw==
+=Usgl
+-----END PGP PUBLIC KEY BLOCK-----</pre>
+</div>
+<div class="key-block">
+<p class="key-label">age</p>
+<pre>age1xu0ekjuasphn0m0cvry9phhl68hfe325dahdw5ahqa0y7akjkcnsr96267</pre>
+</div>
+<div class="key-block">
+<p class="key-label">cosign &middot; legacy (verify old signatures)</p>
+<pre>-----BEGIN PUBLIC KEY-----
+MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEcpq+leTNpFEZNDKuhYuZU23PxG1A
+JvUTTkWGPbqdaMv+5RlLyxE+WWsr6F1xbkoXaRkaIERN57i5nvfgiE+Okw==
+-----END PUBLIC KEY-----</pre>
+</div>
+<div class="key-block">
+<p class="key-label">minisign &middot; legacy (verify old signatures)</p>
+<pre>RWT/WMHDrmSSxgM1vYt24hxqczz6U++fnfGo+YmV9f5MYyFXitwO4m5B</pre>
+</div>
+<div class="key-block">
+<p class="key-label">keyoxide &middot; transition</p>
+<pre>openpgp4fpr:E61D2BE078AF1A4E8C5EC0722715F0EDFFA4A8B9</pre>
+</div>
+<div class="key-block">
+<p class="key-label">keyoxide &middot; legacy</p>
+<pre>openpgp4fpr:4AFD97748B3AA4E6216FA061F515013ECE980AE2</pre>
+</div>
+</div>
+
+<div class="footer">
+<p>ssh into <a href="https://tilde.club">tilde.club</a> and <a href="https://tilde.town">tilde.town</a> and join the community!<br>
+last updated: 2026-12-11<br>
+built with ❤️ on Treaty 7 territory<br>
+have a wonderful day!</p>
+</div>
+
+</body>
+</html>
